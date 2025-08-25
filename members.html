@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ato Ni Members</title>
+  <style>
+    /* Reset & Base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(to right, #1ea5ed,rgb(12, 170, 198), #5a97e8b4);
+      background-attachment: fixed;
+      color: black;
+    }
+
+    /* Navbar */
+    nav {
+      
+      background: rgba(100,100,100,0.7);
+      padding: 15px 30px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(5px);
+      
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav ul li {
+      margin: 0 15px;
+      position: relative;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1rem;
+      padding: 5px 0;
+      position: relative;
+      transition: color 0.3s ease;
+    }
+    nav ul li a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0%;
+      height: 2px;
+      background: cyan;
+      transition: width 0.3s ease;
+    }
+    nav ul li a:hover::after {
+      width: 100%;
+    }
+    nav ul li a:hover {
+      color: cyan;
+    }
+
+    /* Header */
+    h1, h2 {
+      text-align: center;
+      margin: 20px 0 10px;
+      color: black;
+    }
+    h1 {
+      font-size: 2.2rem;
+    }
+    h2 {
+      font-size: 1.5rem;
+      color: rgb(1, 4, 8);
+    }
+
+    /* Container */
+    .container {
+      max-width: 2200px;
+      margin: 40px auto;
+      padding: 20px;
+      display: grid;
+    
+
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    /* Profile Card */
+    .profile {
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeInUp 0.8s forwards;
+    }
+    .profile:nth-child(odd) { animation-delay: 0.5s; }
+    .profile:nth-child(even) { animation-delay: 0.4s; }
+
+    @keyframes fadeInUp {
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .profile:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    }
+    .profile img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+      border: 4px solid #eee;
+    }
+    .label {
+      font-weight: bold;
+      color: #444;
+    }
+    .info p { margin: 5px 0; }
+    .facebook a {
+      color: #1877f2;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .facebook a:hover { text-decoration: underline; }
+    .eme { color: crimson; font-style: italic; }
+    .who { color: teal; font-style: italic; }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.8);
+      color: white;
+      margin-top: 40px;
+    }
+
+    
+  </style>
+</head>
+<body>
+
+  >
+
+ 
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li> <h1>Ato Ni Boarding House</h1>
+     <h2>The Housemates:</h2></li>
+     <li> </li>
+     
+      <li><a href="home.html">Home</a></li>
+      <li><a href="members.html">Borders</a></li>
+      <li><a href="index2.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><input type="date"></li>
+    </ul>
+  </nav>
+
+  <!-- All Profiles -->
+  <div class="container">
+
+    <!-- Kj -->
+    <div class="profile">
+      <img src="./image/grad.jpg" alt="KjDeluna">
+      <div class="info">
+        <p class="label">Name: <span class="facebook"><a href="https://www.facebook.com/kj.deluna.2024">@KjDeluna</a></span></p>
+        <p class="label">Status:</p><p>Single Ready to mingle</p>
+        <p class="label">Saying:</p><p>"We love the earth and <em class="eme">I LOVE</em> my <em class="who">CLASSMATES</em>"</p>
+      </div>
+    </div>
+
+    <!-- Arc -->
+    <div class="profile">
+      <img src="./image/Buang.jpg" alt="ArcManiquez">
+      <div class="info">
+        <p class="label">Name: <span class="facebook"><a href="https://www.facebook.com/arc.maniquez/photos">@ArcManiquez</a></span></p>
+        <p class="label">Status:</p><p>Single Ready <em class="eme">TUMIRA</em> ng Tris</p>
+        <p class="label">Saying:</p><p>"I love myself especially <em class="eme">YOU</em> my <em class="who">CLASSMATE</em>"</p>
+      </div>
+    </div>
+
+    <!-- Jerome -->
+    <div class="profile">
+      <img src="./image/jerome.png" alt="JeromeQuimbo">
+      <div class="info">
+        <p class="label">Name: <span class="facebook"><a href="https://www.facebook.com/jerome.quimbo.77">@JeromeQuimbo</a></span></p>
+        <p class="label">Status:</p><p>Menyu-onon</p>
+        <p class="label">Saying:</p><p>"Live, laugh and <em class="eme">LOVE</em> me"</p>
+      </div>
+    </div>
+
+    <!-- Riksil -->
+    <div class="profile">
+      <img src="./image/riksil.png" alt="RexaelMarcMarave">
+      <div class="info">
+        <p class="label">Name: <span class="facebook"><a href="https://www.facebook.com/rexaelmarc.marave.3">@RexaelMarcMarave</a></span></p>
+        <p class="label">Status:</p><p>  <em>Complicated</em></p>
+        <p class="label">Saying:</p><p>"Born to be <em class="eme">WILD</em>"</p>
+      </div>
+    </div>
+
+    <!-- Razel -->
+    <div class="profile">
+      <img src="./image/razel.jpg" alt="RazelGanut">
+      <div class="info">
+        <p class="label">Name: <span class="facebook"><a href="https://www.facebook.com/razel.tabacon.ganut.2024">@RazelGanut</a></span></p>
+        <p class="label">Status:</p><p>Wako kasabut og <em class="eme">UYAB</em> bami</p>
+        <p class="label">Saying:</p><p>"Time is a treasure to love"</p>
+      </div>
+    </div>
+
+    <!-- Aysil -->
+    <div class="profile">
+      <img src="./image/aysil.jpg" alt="AicylOmamalin">
+      <div class="info">
+        <p class="label">Name: <span class="facebook"><a href="https://www.facebook.com/aicyl.omamalin.2025">@AicylOmamalin</a></span></p>
+        <p class="label">Status:</p><p>Single pa karun</p>
+        <p class="label">Saying:</p><p>"i love arc"</p>
+      </div>
+    </div>
+
+    <!-- Ivah -->
+    <div class="profile">
+      <img src="./image/Ivah.jpg" alt="IvahMusico">
+      <div class="info">
+        <p class="label">Name: <span class="facebook"><a href="https://www.facebook.com/ivah.musico">@IvahMusico</a></span></p>
+        <p class="label">Status:</p><p>Single <em class="eme">PASS</em> sa ana</p>
+        <p class="label">Saying:</p><p>"Laay na mag <em>ML</em>"</p>
+      </div>
+    </div>
+
+    <!-- Jenevie -->
+    <div class="profile">
+      <img src="./image/jinibib.jpg" alt="Jenevie Musico">
+      <div class="info">
+        <p class="label">Name: <span class="facebook"><a href="https://www.facebook.com/jenevie.musico.2025">@JenevieMusico</a></span></p>
+        <p class="label">Status:</p><p>Single pa karun</p>
+        <p class="label">Saying:</p><p>"Ayaw lagi panghadlok dai ba!"</p>
+      </div>
+    </div>
+
+    <!-- Bugart-->
+    <div class="profile">
+      <img src="./image/bugart.png" alt="JohndelCuevas ">
+      <div class="info">
+        <p class="label">Name: <span class="facebook"><a href="https://www.facebook.com/montilla.johndel">@JohndelCuevas</a></span></p>
+        <p class="label">Status:</p><p>Single japon ambut ani</p>
+        <p class="label">Saying:</p><p>"Hala dai kinsa nang tao"</p>
+      </div>
+    </div>
+
+    <!-- ninyu -->
+    <div class="profile">
+      <img src="./image/ninyu.png" alt="NiñoMascadillaRama ">
+      <div class="info">
+        <p class="label">Name: <span class="facebook"><a href="https://www.facebook.com/djrhum.mascadilla">@NiñoMascadillaRama </a></span></p>
+        <p class="label">Status:</p><p>Taken guro</p>
+        <p class="label">Saying:</p><p>"Grow a graden is life"</p>
+      </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+</div>
+  
+
+   
+  
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Ato Ni Boarding House</p>
+  </footer>
+
+</body>
+</html>

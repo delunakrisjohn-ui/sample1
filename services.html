@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ato Ni Members</title>
+  <style>
+    /* Reset & Base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(to right, #1ea5ed,rgb(12, 170, 198), #5a97e8b4);
+      background-attachment: fixed;
+      color: black;
+    }
+
+    /* Navbar */
+    nav {
+      
+      background: rgba(100,100,100,0.7);
+      padding: 15px 30px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(5px);
+      
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav ul li {
+      margin: 0 15px;
+      position: relative;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1rem;
+      padding: 5px 0;
+      position: relative;
+      transition: color 0.3s ease;
+    }
+    nav ul li a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0%;
+      height: 2px;
+      background: cyan;
+      transition: width 0.3s ease;
+    }
+    nav ul li a:hover::after {
+      width: 100%;
+    }
+    nav ul li a:hover {
+      color: cyan;
+    }
+
+    /* Header */
+    h1, h2 {
+      text-align: center;
+      margin: 20px 0 10px;
+      color: black;
+    }
+    h1 {
+      font-size: 2.2rem;
+    }
+    h2 {
+      font-size: 1.5rem;
+      color: grey;
+    }
+
+    /* Container */
+    .container {
+      max-width: 2200px;
+      margin: 40px auto;
+      padding: 20px;
+      display: grid;
+    
+
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    /* Profile Card */
+    
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.8);
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Ato Ni Boarding House</h1>
+  <h2>SERVICES OFFERED:</h2>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="home.html">Home</a></li>
+      <li><a href="members.html">Borders</a></li>
+      <li><a href="index2.html">About Us</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><input type="date"></li>
+    </ul>
+  </nav>
+
+  
+   
+    
+
+
+
+
+
+
+
+
+
+
+</div>
+  
+
+   
+  
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Ato Ni Boarding House</p>
+  </footer>
+
+</body>
+</html>

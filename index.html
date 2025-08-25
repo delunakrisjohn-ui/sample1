@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ato Ni Members</title>
+  <style>
+    /* Reset & Base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box; 
+    }
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(to right, #1ea5ed, rgb(12, 170, 198), #5a97e8b4);
+      background-attachment: fixed;
+      color: black;
+    }
+
+    /* Navbar */
+    nav {
+      background: rgba(100,100,100,0.7);
+      padding: 15px 30px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(5px);
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1rem;
+      position: relative;
+      transition: color 0.3s ease;
+    }
+    nav ul li a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0%;
+      height: 2px;
+      background: cyan;
+      transition: width 0.3s ease;
+    }
+    nav ul li a:hover::after { width: 100%; }
+    nav ul li a:hover { color: cyan; }
+    nav ul li input[type="date"] {
+      padding: 4px;
+      border-radius: 6px;
+      border: none;
+    }
+
+    /* Hero Section */
+    .Welcome {
+      text-align: center;
+      padding: 80px 20px;
+      color: white;
+    }
+    .Welcome h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.4);
+    }
+    .Welcome p {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+    }
+    .Welcome a {
+      background: cyan;
+      color: black;
+      padding: 12px 25px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .Welcome a:hover {
+      background: white;
+      color: teal;
+    }
+
+    /* Sections */
+    section {
+      max-width: 1100px;
+      margin: 60px auto;
+      padding: 20px;
+      text-align: center;
+    }
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: black;
+    }
+    section p {
+      font-size: 1.1rem;
+      color: #333;
+      margin-bottom: 30px;
+    }
+
+    /* Grid Features */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+    }
+    .card h3 {
+      margin-bottom: 10px;
+      color: teal;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.8);
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="members.html">Borders</a></li>
+      <li><a href="index2.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><input type="date"></li>
+    </ul>
+  </nav>
+  
+  <!-- Hero -->
+  <div class="Welcome">
+    <h1>Welcome to Ato Ni Boarding House</h1>
+    <p>Your home away from home — safe, comfortable, and friendly.</p>
+    <a href="members.html">Meet Our Borders</a>
+  </div>
+
+  <!-- About Section -->
+  <section>
+    <h2>About Us</h2>
+    <h2><p>Welcome to Ato Ni Boarding House—your home away from home! 🌟 Whether you’re a student chasing your dreams or a professional building your career, we’re here to make your stay as cozy, fun, and stress-free as possible.
+
+We’ve got clean and comfy spaces, a friendly community, and everything you need to feel right at home. At Ato Ni, it’s not just about having a room—it’s about being part of a place where you belong. Stay with us, and let’s make everyday living more enjoyable together! 💙
+
+
+
+    </p></h2>
+  </section>
+
+  <!-- Services Section -->
+  <section>
+    <h2> <em>Our Services</em></h2>
+    <div class="grid">
+      <div class="card">
+        <h3> <em>Comfortable Rooms</em></h3>
+        <p>Fully furnished rooms with clean, cozy spaces for rest and study.</p>
+      </div>
+      <div class="card">
+        <h3> <em>Free Wi-Fi</em></h3>
+        <p>Fast and reliable internet connection available 24/7.</p>
+      </div>
+      <div class="card">
+        <h3> <em>Secure Environment</em></h3>
+        <p>Safe, gated compound with CCTV and friendly community.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Preview Members -->
+  <section>
+    <h2> <em>Meet Our Borders</em></h2>
+    <p>Our boarders are more than just tenants — they’re part of the family.</p>
+    <a href="members.html" class="hero-btn">View Members</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Ato Ni Boarding House | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>

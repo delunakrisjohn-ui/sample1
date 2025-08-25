@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ato Ni Members</title>
+  <style>
+    /* Reset & Base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(to right, #1ea5ed, rgb(12, 170, 198), #5a97e8b4);
+      background-attachment: fixed;
+      color: black;
+    }
+
+    
+
+    /* Navbar */
+    nav {
+      background: rgba(100,100,100,0.7);
+      padding: 15px 30px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(5px);
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1rem;
+      position: relative;
+      transition: color 0.3s ease;
+    }
+    nav ul li a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0%;
+      height: 2px;
+      background: cyan;
+      transition: width 0.3s ease;
+    }
+    nav ul li a:hover::after {
+      width: 100%;
+    }
+    nav ul li a:hover {
+      color: cyan;
+    }
+
+    /* Header */
+    h1, h2 {
+      text-align: center;
+      margin: 20px 0 10px;
+      color: black;
+    }
+    h1 {
+      font-size: 2.2rem;
+    }
+    h2 {
+      font-size: 1.5rem;
+      color: grey;
+    }
+
+    /* Banner photo */
+    .bh_photo img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      margin-bottom: 20px;
+      border: 4px solid #eee;
+      border-radius: 12px;
+    }
+
+    /* About section */
+    section {
+     
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+      text-align: center;
+      
+    }
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: black;
+    }
+    section p {
+      margin-top: -400px;
+      font-size: 1.1rem;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Gallery */
+    .container2 {
+      
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .bh_photo2 {
+      overflow: hidden;
+      border-radius: 12px;
+      border: 4px solid #dae5e9;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .bh_photo2 img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+    .bh_photo2:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+    .bh_photo2:hover img {
+      transform: scale(1.05);
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.8);
+      color: white;
+      margin-top: 40px;
+    }
+    .about {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: black;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Ato Ni Boarding House</h1>
+  <h2 class="about">ABOUT US:</h2>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="home.html">Home</a></li>
+      <li><a href="members.html">Borders</a></li>
+      <li><a href="index2.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><input type="date"></li>
+    </ul>
+  </nav>
+
+  <!-- Banner -->
+  <div class="bh_photo">
+    <img src="./image/soft-pink-blue-gradient-halftone-background-vector-design_901408-18674.avif" alt="Banner">
+  </div>
+
+  <!-- About section -->
+  <section>
+   
+    <p>
+      Welcome to <strong>Ato Ni Boarding House</strong>—your home away from home! 🌟 
+      Whether you’re a student chasing your dreams or a professional building your career, 
+      we’re here to make your stay as cozy, fun, and stress-free as possible.
+
+      We’ve got clean and comfy spaces, a friendly community, and everything you need to feel right at home. 
+      At Ato Ni, it’s not just about having a room—it’s about being part of a place where you belong. 
+      Stay with us, and let’s make everyday living more enjoyable together! 💙
+    </p>
+  </section>
+
+  <!-- Photo gallery -->
+  <div class="container2">
+    <div class="bh_photo2"><img src="./image/razel.jpg" alt="Razel"></div>
+    <div class="bh_photo2"><img src="./image/aysil.jpg" alt="Aysil"></div>
+    <div class="bh_photo2"><img src="./image/Buang.jpg" alt="Buang"></div>
+    <div class="bh_photo2"><img src="./image/grad.jpg" alt="Graduation"></div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Ato Ni Boarding House</p>
+  </footer>
+
+</body>
+</html>
